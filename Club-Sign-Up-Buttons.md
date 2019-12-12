@@ -30,10 +30,10 @@ only titles and links are required.
 If you do not enter anything for the join_btn_text, the join button says "Join Now".
 
 **example 1:**
-`[club_dropdown_button titles="title 1,Title 2,Title 3" links="https://google.ca,https://facebook.com,https://wineworks.co"]`
+`[club_dropdown_button titles="Club Option 1,Club Option 2,Club Option 3" links="https://spectratemplate.com/club/club-1,https://spectratemplate.com/club/club-2,https://spectratemplate.com/club/club-3"]`
 
 **example 2:**
-`[club_dropdown_button titles="title 1,Title 2,Title 3" links="https://google.ca,https://facebook.com,https://wineworks.co" join_btn_text="Sign Up Today" ]`
+`[club_dropdown_button titles="Club Option 1,Club Option 2,Club Option 3" links="https://spectratemplate.com/club/club-1,https://spectratemplate.com/club/club-2,https://spectratemplate.com/club/club-3" join_btn_text="Sign Up Today" ]`
 
 _**Note:** the club dropdown does not "smart", and does not change based on whether the customer is a club member or not. Other options for club members should be provided to manage their club if using this shortcode._
 
