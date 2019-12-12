@@ -40,7 +40,7 @@ only titles and links are required.
 If you do not enter anything for the join_btn_text, the join button says "Join Now".
 
 **example 1:**
-`[club_dropdown_button titles="Choice Club,Premium Club" links="/club/premium,/club/choice"]`
+`[club_dropdown_button titles="Choice Club,Premium Club" links="https://spectratemplate.com/club/premium,https://spectratemplate.com/club/choice"]`
 
 **example 2:**
 `[club_dropdown_button titles="Choice Club,Premium Club" links="https://spectratemplate.com/club/premium,https://spectratemplate.com/club/choice" join_btn_text="Sign Up Today" ]`
