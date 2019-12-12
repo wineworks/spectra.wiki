@@ -19,6 +19,8 @@ _(the slug is obtained from the club setup in the Commerce7 admin panel)_
 For clubs that have multiple options sometimes it is better to show a dropdown select.
 Spectra offers a WordPress "shortcode" that will render the dropdown.
 
+For this method you need the _**club URL**_
+
 There are 3 fields in this shortcode:
 
 * titles
