@@ -19,6 +19,8 @@ Use the following short code:
 
 _(the slug is obtained from the club setup in the Commerce7 admin panel)_
 
+[[assets/images/WP-Admin-ClubButton.jpg]]
+
 ## Option 3: Club Sign with Dropdown
 For clubs that have multiple options sometimes it is better to show a dropdown select.
 Spectra offers a WordPress "shortcode" that will render the dropdown.
