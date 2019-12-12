@@ -10,6 +10,8 @@ The simplest way is to simply link to the club using the club URL.
 Create some text on your page for example "Join the club" and add the following URL as a link.
 https://spectratemplate.com/club/spectra-choice-club
 
+[[assets/images/WP-Admin-ClubLink.jpg]]
+
 ## Option 2: Smart Commerce7 button
 To insert a smart club sign up button which changes based on whether the customer is a club member or not.
 The text in the button changes from "**Join Now**" to "**Manage Club**"
