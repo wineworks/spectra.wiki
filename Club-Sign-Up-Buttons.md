@@ -1,12 +1,16 @@
 There are 3 ways to add a club sign up button to your club page.
 
-The first thing you need to do is capture the **_slug_** of your club from the Commerce7 Admin Panel.
+The first thing you need to do is capture the **_slug_** or the _**URL**_ of your club from the Commerce7 Admin Panel.
 You can find this by going to the club detail screen in Commerce7
 
 [[assets/images/C7-Club-Club-Detail.jpg]]
 
+## Option 1: Simple Link
+The simplest way is to simply link to the club using the club URL.
+Create some text on your page for example "Join the club" and add the following URL as a link.
+https://spectratemplate.com/club/spectra-choice-club
 
-## Option 1: Smart Commerce7 button
+## Option 2: Smart Commerce7 button
 To insert a smart club sign up button which changes based on whether the customer is a club member or not.
 The text in the button changes from "**Join Now**" to "**Manage Club**"
 
@@ -15,7 +19,7 @@ Use the following short code:
 
 _(the slug is obtained from the club setup in the Commerce7 admin panel)_
 
-## Option 2: Club Sign with Dropdown
+## Option 3: Club Sign with Dropdown
 For clubs that have multiple options sometimes it is better to show a dropdown select.
 Spectra offers a WordPress "shortcode" that will render the dropdown.
 
