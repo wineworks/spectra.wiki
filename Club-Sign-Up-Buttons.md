@@ -1,3 +1,11 @@
+There are 3 ways to add a club sign up button to your club page.
+
+The first thing you need to do is capture the slug or the club URL of your club from the Commerce7 Admin Panel.
+You can find this by going to the club detail screen in Commerce7
+
+[[assets/images/C7-Club-Club-Detail.jpg]]
+
+
 ## Option 1: Smart Commerce7 button
 To insert a smart club sign up button which changes based on whether the customer is a club member or not.
 The text in the button changes from "**Join Now**" to "**Manage Club**"
