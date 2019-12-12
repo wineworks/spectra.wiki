@@ -47,4 +47,5 @@ If you do not enter anything for the join_btn_text, the join button says "Join N
 
 _**Note:** the club dropdown does not "smart", and does not change based on whether the customer is a club member or not. Other options for club members should be provided to manage their club if using this shortcode._
 
-![Club buttons](http://spectra.wineworks.co/documentation/images/club-buttons.jpg)
+[[assets/images/WP-Admin-ClubSelect.jpg]]
+[[assets/images/Website-ClubDisplay.jpg]]
