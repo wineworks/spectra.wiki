@@ -1,1 +1,0 @@
-Preparing Images for your template

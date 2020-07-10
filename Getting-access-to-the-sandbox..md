@@ -1,1 +1,0 @@
-Getting access to the sandbox.
