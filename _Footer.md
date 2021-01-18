@@ -1,1 +1,1 @@
-A Wine Works WordPress template
+A Wine Works WordPress template designed for Commerce7
